@@ -350,16 +350,6 @@
       }
     },
     {
-      "key": "Yimi",
-      "name": "👀咕噜┃热门4K",
-      "type": 3,
-      "api": "csp_Gulu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
       "key": "4K影视2",
       "name": "👀热门┃低版4K",
       "type": 3,
